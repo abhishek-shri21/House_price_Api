@@ -51,7 +51,7 @@ This project was built as part of learning FastAPI from the *Code with Sagar* Yo
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/House_price_Api.git
+git clone https://github.com/abhishek-shri21/House_price_Api.git
 cd House_price_Api
 ```
 
